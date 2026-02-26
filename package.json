@@ -1,5 +1,5 @@
 {
-  "name": "graph-it-live",
+  "name": "@iflow-mcp/magic5644-graph-it-live",
   "displayName": "Graph-It-Live",
   "description": "Visualize file dependencies as an interactive graph. Analyze imports, detect circular dependencies, and explore project architecture. Includes MCP Server for AI/LLM integration with GitHub Copilot, cursor, Antigravity or other AI assistants.",
   "version": "0.0.1",
